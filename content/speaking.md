@@ -142,6 +142,11 @@ _Nível: Fundamental (100) ao Intermediário (200)_
 
 # Featured Appearances
 
+**AWS re:Invent 2026** · Las Vegas, US, December 2026 \
+_COM105 — Women Who Build, Lead & Scale_ · Co-host, with Omshree Butani and Julia Furst Morgado \
+_COM205 — From Cloud Fundamentals to Hands-On AWS: Making Cloud Concepts Click_ · Co-host, with Priscila Araújo and Jéssica Cristina Coelho \
+Two community meetups at AWS’s largest global conference: one on building, leading, and scaling a career as a woman in tech; one on teaching cloud fundamentals to learners from very different backgrounds, using the Cloud Learning Framework from Hub Conectadas.
+
 **AWS re:Invent 2024** · Las Vegas, US, December 2024  
 _ACT177 — Women in Tech Fireside Chat & Meetup_  
 Speaker at AWS's largest global conference. Participated in a curated
