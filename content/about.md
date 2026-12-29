@@ -70,7 +70,7 @@ If any of this sounds like where you are → [start here](/articles)
 
 **AI Python for Beginners** - DeepLearning.AI - Feb 2026
 
-**Al Fluency Framework & Foundations** - Anthropic - Feb 2026
+**AI Fluency Framework & Foundations** - Anthropic - Feb 2026
 
 **AWS Knowledge: Cloud Essentials** - AWS - Sep 2024
 
