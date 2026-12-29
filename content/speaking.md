@@ -50,9 +50,8 @@ AWS User Group Skåne (Malmö, Sweden, Sep 2025)
 
 ## [What Community taught me about Tech that no course could](https://sessionize.com/s/suzana-melo/what-community-taught-me-about-tech-that-no-course/188200)
 
-I moved to New Zealand in 2014 without speaking English and started a career in tech with no previous technical background, after 20 solid years in Communications. Almost everything that happened after the first meetup I went to shaped my life: mentors I found because I asked, a community I helped build because none existed yet where I was, and connections that filled the gap when a stalled job search could easily have made me quit.
-In this session, I'll walk through how tech communities (AWS User Groups, internal company meetups, open source, and everything in between) actually develop skills and accelerate a career, not as a concept, but through specific people and specific moments that shaped mine both technically and personally.
-I'll cover how I went from attending to organizing, how that opened real mentoring opportunities on both sides, and what I'd tell anyone still deciding whether showing up is worth it.
+I moved to New Zealand in 2014 without speaking English and started a career in tech with no previous technical background, after nearly 20 years in communications. Almost everything that happened after the first meetup I went to shaped my life: mentors I found because I asked, a community I helped build because none existed yet where I was, and connections that kept me going when it would have been easy to quit. In this session, I’ll walk through how tech communities (AWS User Groups, internal company meetups, open source, and everything in between) actually develop skills and accelerate a career, not as a concept, but through specific people and specific moments that shaped mine both technically and personally. \
+I’ll cover how I went from attending to organizing, how that opened real mentoring opportunities on both sides, and what I’d tell anyone still deciding whether showing up is worth it.
 
 _Level: Foundational (100)_
 
@@ -137,11 +136,16 @@ Pontos chaves:
 
 _Nível: Fundamental (100) ao Intermediário (200)_
 
-**Apresentado em:** AWS Community Day Portugal (Lisboa, Portugal, Set 2025) · Cloud Voices Connect (Online, Ago 2026) · AWS User Group Manaus (Manaus, Amazonas-BR, Set 2026) · AWS Community Day Brasil - Norte (Belém, Pará-BR, Out 2026)
+**Apresentado em:** AWS Community Day Portugal (Lisboa, Portugal, Set 2025) · Cloud Voices Connect (Online, Ago 2026) · AWS User Group Manaus (Manaus, Amazonas-BR, Set 2026) · AWS Community Day Brasil - Norte (Belém, Pará-BR, Out 2026) · AWS User Group Sorocaba (Online, Dez 2026)
 
 ---
 
 # Featured Appearances
+
+**AWS re:Invent 2026** · Las Vegas, US, December 2026 \
+_COM105 — Women Who Build, Lead & Scale_ · Co-host, with Omshree Butani and Julia Furst Morgado \
+_COM205 — From Cloud Fundamentals to Hands-On AWS: Making Cloud Concepts Click_ · Co-host, with Priscila Araújo and Jéssica Cristina Coelho \
+Two community meetups at AWS’s largest global conference: one on building, leading, and scaling a career as a woman in tech; one on teaching cloud fundamentals to learners from very different backgrounds, using the Cloud Learning Framework from Hub Conectadas.
 
 **AWS re:Invent 2024** · Las Vegas, US, December 2024  
 _ACT177 — Women in Tech Fireside Chat & Meetup_  
@@ -174,7 +178,7 @@ I also run hands-on workshops for events and teams, from career growth for women
 
 ## Speaker Bio
 
-**[Suzana Melo](https://www.linkedin.com/in/suzanamelo-m/)** is a full-stack engineer and AWS Community Builder who moved into tech in her 40s, after 20+ years in journalism and media leadership in Brazil. She founded [The Mentor Gap](https://thementorgap.org/), a free initiative that creates resources for people growing without a mentor, and for new mentors getting started. She has spoken at AWS re:Invent in Las Vegas, AWS Community Days across Europe and APAC, and user groups across three continents, in English and Portuguese. Her articles on career change, cloud, and AWS have reached up to 14,000+ views. She is studying for a postgraduate specialization in AI and Machine Learning at PUC Minas and focuses on making cloud and AI accessible to career changers, women, and underrepresented groups.
+**[Suzana Melo](https://www.linkedin.com/in/suzanamelo-m/)** is a full-stack engineer and AWS Community Builder who moved into tech in her 40s, after nearly 20 years in journalism and media leadership in Brazil. She founded [The Mentor Gap](https://thementorgap.org/), a free initiative that creates resources for people growing without a mentor, and for new mentors getting started. She received the Diversity & Inclusion Champion of the Year award at the EMEA AWS re:Invent Mixer Awards 2026. She has spoken at community sessions at AWS re:Invent in Las Vegas (2024 and 2026), at AWS Community Days across Europe, APAC, and Brazil, and at user groups across three continents, in English and Portuguese. Her articles on career change, cloud, and AWS have reached up to 14,000+ views. She is studying for a postgraduate specialization in AI and Machine Learning at PUC Minas and focuses on making cloud and AI accessible to career changers, women, and underrepresented groups.
 
 **Available for:** conference talks, workshops, panels, fireside chats.\
 **Languages:** English, Portuguese.\

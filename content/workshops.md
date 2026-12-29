@@ -87,7 +87,7 @@ Antes da prática, uma introdução cobre os conceitos necessários para acompan
 
 Estudantes e profissionais de tecnologia que já programam um pouco. Não é necessária experiência com IA ou LLMs.
 
-- 18 anos ou mais (exigência da e do Claude)
+- 18 anos ou mais (exigência da AWS e do Claude)
 - Noções básicas de Python
 - Compreensão de JSON
 - Familiaridade geral com a AWS (não é necessária experiência aprofundada)

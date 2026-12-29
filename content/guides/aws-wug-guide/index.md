@@ -1,18 +1,26 @@
 +++
 date = '2026-08-04T12:00:00+02:00'
+lastmod = '2026-12-28'
 draft = false
 showTableOfContents = true
-title = 'AWS Women’s User Groups & DEI Guide'
-tags = ['Guides', 'AWS User Groups', 'AWS Women User Groups', 'DEI', 'Community Building']
+title = 'DEI Guide for AWS User Groups and Women’s User Groups'
+tags = ['Guides', 'AWS User Groups', 'AWS Women’s User Groups', 'DEI', 'Community Building']
 +++
 
-**_A guide to planning, launching, managing, and growing one._**
+**_A guide to planning, launching, managing, and growing diverse and inclusive User Groups._**
 
 ---
 
-_Implementing DEI, providing a safe space, fostering learning and growth, and what more to watch for._
+_Implementing DEI, creating safe spaces, and supporting learning and growth in any AWS User Group._
 
-**AWS Women's User Groups** are an effective way to increase the representation of women, trans women, and non-binary people in local AWS communities by creating inclusive spaces where they can connect, learn, and grow together.
+## Who this guide is for
+
+- **Any AWS User Group leader** who wants a more diverse and inclusive community: the sections on codes of conduct, safe spaces, speaker diversity, accessibility, and growth apply to every group.
+- **Anyone starting an AWS Women’s User Group:** the sections on why and when to create one, and how to launch it, are written for you.
+
+## AWS Women's User Groups: why and when to create one?
+
+**AWS Women's User Groups** are an effective way to increase the representation of women (including trans women) and non-binary people in local AWS communities by creating inclusive spaces where they can connect, learn, and grow together.
 
 - **Planning:** what you need to know and how to prepare before launching an AWS WUG.
 - **Managing:** how to effectively run an AWS WUG (planning, hosting, event formats, content, accessibility, and speaker management).

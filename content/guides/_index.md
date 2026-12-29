@@ -6,4 +6,4 @@ title = 'AWS User Group & Meetup Guides'
 
 Guides for AWS User Group leaders and meetup organizers: community-building resources built from years of running AWS User Groups and Women in Tech events.
 
-Each guide below covers a different piece of running a healthy community, from keeping members informed and engaged to building DEI and safe spaces into how you operate. Most of it isn't AWS-specific. Adapt what's useful to whatever community you're running.
+Here you can find a DEI guide for AWS User Groups and Women’s User Groups, covering how to plan, launch, manage, and grow a diverse and inclusive community, and a Newsletter resource to help you keep your community informed, valued, and engaged. Both were built for any AWS User Group leader working on DEI, safe spaces, and community growth. The newsletter guide is also available in Brazilian Portuguese.

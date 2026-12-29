@@ -12,7 +12,7 @@ I focus on the people who don't yet see themselves as belonging in tech: women, 
 
 ---
 
-**Articles and posts reaching up to 14,000+ impressions · 4,000+ session viewers across Europe, Africa, Asia-Pacific, and Americas · AWS re:Invent 2024 speaker · Mentoring women in cloud across Africa, Brazil, and Sweden**
+**Diversity & Inclusion Champion of the Year, EMEA AWS re:Invent Mixer Awards 2026 · Articles and posts reaching up to 14,000+ views · 4,000+ combined attendance and views for the AWS Community Builder applicant series across Europe, Africa, Asia-Pacific, and Americas · Spoke at AWS re:Invent community sessions in 2024 and 2026 · Mentoring women in cloud across Africa, Brazil, and Sweden**
 
 **Full speaking history and session abstracts →**[Speaking](/speaking)
 
@@ -28,25 +28,26 @@ I founded The Mentor Gap, a free, noncommercial initiative that creates resource
 **[AWS Community Builder](https://builder.aws.com/community/community-builders)**
 _Aug 2023 – present · Global (EMEA, APAC, LATAM)_
 
-AWS's global program for technical contributors with demonstrated community impact — competitive and application-based, not self-declared. I publish articles on Cloud and AWS fundamentals, deliver talks at user groups and Community Days, and provide individual mentoring to women entering cloud computing. My focus is on making AWS accessible to career changers, immigrants, and underrepresented groups.
+AWS’s global program for technical contributors with demonstrated community impact — competitive and application-based, not self-declared. I publish articles on Cloud and AWS fundamentals, deliver talks at user groups and Community Days, and provide individual mentoring to women entering cloud computing. For the 2026 intake, I created and led a 10-session series for program applicants (6 languages, about 10 regions, 4,000+ combined attendance and views). \
+In 2026, I received the Diversity & Inclusion Champion of the Year award at the EMEA AWS re:Invent Mixer Awards and co-hosted two community sessions at AWS re:Invent. My focus is on making AWS accessible to career changers, immigrants, and underrepresented groups.
 
 **[AWS Community Day Baltic](https://awsbaltic.eu/) — Co-Organizer**
 _Sep 2025 – present · Gdynia, Poland_
 
-Co-organizing this annual regional AWS conference. A full-day event covering cloud, AI, and technology with workshops, keynotes, and sessions from AWS professionals across the Baltics and EMEA. First edition held September 2025; next edition 2027.
+Co-organizing this regional AWS conference, a full-day event covering cloud, AI, and technology. For the first edition (September 2025), I owned the agenda (15 breakout sessions, 20 speakers, 3 tracks by level) and the event’s social media coverage, and delivered a talk; 223 people registered. Next edition 2027.
 
-**[AWS Women's User Group Sweden](https://www.meetup.com/aws-womens-user-group-sweden/) — Founder & Organizer**
+**[AWS Women's User Group Sweden](https://www.meetup.com/aws-womens-user-group-sweden/) — Co-founder & Organizer**
 _Mar 2025 – present · Sweden (contributing remotely)_
 
-I founded this group to create an inclusive space for women and allies in cloud computing at all experience levels. We run meetups, workshops, and networking events focused on AWS enablement. I continue to contribute and support the group from wherever I am in the world.
+I co-founded this group with three other AWS Community Builders to create an inclusive space for women and allies in cloud computing at all experience levels. We run meetups, workshops, and networking events focused on AWS enablement. I continue to contribute to and support the group from wherever I am in the world.
 
-**[Women Innovating in Cloud Africa (WIICA)](https://wicafrica.org) — Mentor · CloudHER Mentorship Program** · _May 2026 – present · Remote (Ghana)_
+**[Women Innovating in Cloud Africa (WIICA)](https://wicafrica.org) — Mentor & Speaker** · _May 2026 – present · Remote (Ghana)_
 
-Volunteer mentor at WIICA, a pan-African non-profit supporting women moving into cloud careers. I provide career guidance, AWS learning path support, CV and LinkedIn reviews, and interview preparation. I previously delivered the closing talk at WIICA’s 12-Week AWS Workshop Challenge in Accra, Ghana (December 2025).
+Volunteer mentor and speaker at WIICA, a pan-African non-profit supporting women moving into cloud careers. I mentor in WIICA’s 12-week CloudHER program (career guidance, AWS learning paths, CV and LinkedIn reviews, interview preparation) and contribute to its webinars, workshops, and talks. I previously delivered the closing talk at WIICA’s 12-Week AWS Workshop Challenge in Accra, Ghana (December 2025).
 
 **[Escola da Nuvem](https://escoladanuvem.org) — AWS Cloud Practitioner Mentor** · _May 2026 – present · Remote (Brazil)_
 
-Volunteer mentor at Escola da Nuvem — a Brazilian non-profit that has placed 5,600+ students in employment through free cloud education. I run four-week group mentoring cycles covering AWS fundamentals, exam strategy, and career guidance for students preparing for the AWS Certified Cloud Practitioner exam.
+Volunteer mentor at Escola da Nuvem — a Brazilian non-profit that has placed 3,000+ students in employment through free cloud education. I run four-week group mentoring cycles covering AWS fundamentals, exam strategy, and career guidance for students preparing for the AWS Certified Cloud Practitioner exam. All mentees passed.
 
 **[AWS User Group Skåne](https://www.meetup.com/aws-user-group-skane/) — Co-Organizer**
 _Aug 2024 – present · Southern Sweden (contributing remotely)_
@@ -62,8 +63,8 @@ Co-organizing the AWS community in Manaus (Amazonas state), with meetups and tal
 
 ## Past roles
 
-**Auckland AWS Tools and Programming Meetup — Founder & Organizer** · Feb 2023 – Nov 2024 \
-Founded and led this AWS developer community in Auckland for nearly two years, creating a space for developers to learn, share, and discuss AWS tools and best practices.
+**Auckland AWS Tools and Programming Meetup — Co-founder & Organizer** · Feb 2023 – Nov 2024 \
+Co-founded this AWS developer community in Auckland with two others and co-led it until Nov 2024, supporting it online after I left New Zealand in July 2024 (the meetup is still running), creating a space for developers to learn, share, and discuss AWS tools and best practices.
 
 **Full-Stack Engineering Auckland — Co-Organizer** · Feb 2020 – Aug 2024 (4+ years) \
 Co-led one of Auckland's active full-stack developer communities for over four years. Regular meetups, knowledge sharing, and developer growth across the Auckland tech ecosystem.
